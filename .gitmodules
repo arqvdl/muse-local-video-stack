@@ -1,0 +1,84 @@
+[submodule "awesome-muse-skills"]
+	path = 00-catalog/awesome-muse-skills
+	url = https://github.com/aicodedecode/awesome-muse-skills.git
+[submodule "index-tts"]
+	path = 01-voice-sound/index-tts
+	url = https://github.com/index-tts/index-tts.git
+[submodule "MuseTalk"]
+	path = 01-voice-sound/MuseTalk
+	url = https://github.com/TMElyralab/MuseTalk.git
+[submodule "whisperX"]
+	path = 01-voice-sound/whisperX
+	url = https://github.com/m-bain/whisperX.git
+[submodule "DeepFilterNet"]
+	path = 01-voice-sound/DeepFilterNet
+	url = https://github.com/Rikorose/DeepFilterNet.git
+[submodule "ACE-Step-1.5"]
+	path = 01-voice-sound/ACE-Step-1.5
+	url = https://github.com/ACE-Music/ACE-Step-1.5.git
+[submodule "stable-audio-3"]
+	path = 01-voice-sound/stable-audio-3
+	url = https://github.com/Stability-AI/stable-audio-3.git
+[submodule "FunClip"]
+	path = 02-cut-caption/FunClip
+	url = https://github.com/modelscope/FunClip.git
+[submodule "auto-editor"]
+	path = 02-cut-caption/auto-editor
+	url = https://github.com/WyattBlue/auto-editor.git
+[submodule "ffmpeg-skill"]
+	path = 02-cut-caption/ffmpeg-skill
+	url = https://github.com/kajisho5/ffmpeg-skill.git
+[submodule "PySceneDetect"]
+	path = 02-cut-caption/PySceneDetect
+	url = https://github.com/Breakthrough/PySceneDetect.git
+[submodule "VideoLingo"]
+	path = 02-cut-caption/VideoLingo
+	url = https://github.com/Huanshere/VideoLingo.git
+[submodule "openshorts"]
+	path = 02-cut-caption/openshorts
+	url = https://github.com/mutonby/openshorts.git
+[submodule "pyCapCut"]
+	path = 02-cut-caption/pyCapCut
+	url = https://github.com/GuanYixuan/pyCapCut.git
+[submodule "Editroom"]
+	path = 03-pro-editors-mcp/Editroom
+	url = https://github.com/robbietilton/Editroom.git
+[submodule "davinci-resolve-mcp"]
+	path = 03-pro-editors-mcp/davinci-resolve-mcp
+	url = https://github.com/samuelgursky/davinci-resolve-mcp.git
+[submodule "Adobe_Premiere_Pro_MCP"]
+	path = 03-pro-editors-mcp/Adobe_Premiere_Pro_MCP
+	url = https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP.git
+[submodule "fcp-mcp-server"]
+	path = 03-pro-editors-mcp/fcp-mcp-server
+	url = https://github.com/DareDev256/fcp-mcp-server.git
+[submodule "video2x"]
+	path = 04-footage/video2x
+	url = https://github.com/k4yt3x/video2x.git
+[submodule "sam2"]
+	path = 04-footage/sam2
+	url = https://github.com/facebookresearch/sam2.git
+[submodule "oil-cover"]
+	path = 04-footage/oil-cover
+	url = https://github.com/oil-oil/oil-cover.git
+[submodule "Muse-animated-short-film"]
+	path = 05-motion/Muse-animated-short-film
+	url = https://github.com/sonlovinbot-team/Muse-animated-short-film.git
+[submodule "remotion-skills"]
+	path = 05-motion/remotion-skills
+	url = https://github.com/remotion-dev/skills.git
+[submodule "motion-design-skill"]
+	path = 05-motion/motion-design-skill
+	url = https://github.com/LottieFiles/motion-design-skill.git
+[submodule "vibe-motion-skills"]
+	path = 05-motion/vibe-motion-skills
+	url = https://github.com/vibe-motion/skills.git
+[submodule "hyperframes"]
+	path = 05-motion/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "MuseLink"]
+	path = 06-finish/MuseLink
+	url = https://github.com/Aenvo/MuseLink.git
+[submodule "FFmpeg"]
+	path = 06-finish/FFmpeg
+	url = https://github.com/FFmpeg/FFmpeg.git
