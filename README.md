@@ -6,6 +6,7 @@ Every repo is registered here as a **git submodule** inside its category folder,
 stays light and always points at the original upstream.
 
 Full install report (Persian): [INSTALL-REPORT.md](INSTALL-REPORT.md)
+24fps.dev sweep — sorting + classification for the MAZ/KAZ/DAZ workflow: [CLASSIFICATION-24FPS.md](CLASSIFICATION-24FPS.md)
 
 ## Folders
 
@@ -18,6 +19,10 @@ Full install report (Persian): [INSTALL-REPORT.md](INSTALL-REPORT.md)
 | `04-footage` | video2x, sam2, oil-cover |
 | `05-motion` | Muse-animated-short-film, remotion-skills, motion-design-skill, vibe-motion-skills, hyperframes |
 | `06-finish` | MuseLink, FFmpeg |
+| `07-maz-core` | 24fps sweep, MAZ lane: persian-video, reanimate, hyperstory, motionmaxxing, earshot, ghost-editor, collage-broll, higgsfield… |
+| `08-kaz-ads` | 24fps sweep, KAZ lane: kinetic-typography, apple-motion, product-launch-motion, cinetic, saas-motion-kit… |
+| `09-daz-money` | 24fps sweep, DAZ lane: anything2explainer, clipify, faceless-shorts, what-if, paper-reel, paper2video… |
+| `10-reference` | awesome-ai-motion (637 techniques), 24fps-skills, elevenlabs, blender-skills |
 
 ## Get everything
 

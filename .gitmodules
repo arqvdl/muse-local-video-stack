@@ -82,3 +82,111 @@
 [submodule "FFmpeg"]
 	path = 06-finish/FFmpeg
 	url = https://github.com/FFmpeg/FFmpeg.git
+[submodule "persian-video-skill"]
+	path = 07-maz-core/persian-video-skill
+	url = https://github.com/Mrmppro/persian-video-skill.git
+[submodule "reanimate"]
+	path = 07-maz-core/reanimate
+	url = https://github.com/kunguma-vishnu/reanimate.git
+[submodule "hyperstory"]
+	path = 07-maz-core/hyperstory
+	url = https://github.com/nikolas-sapa/hyperstory.git
+[submodule "motionmaxxing"]
+	path = 07-maz-core/motionmaxxing
+	url = https://github.com/Tejashmakwana/motionmaxxing.git
+[submodule "video-pacing-audit"]
+	path = 07-maz-core/video-pacing-audit
+	url = https://github.com/getrich67/claude-skill-video-pacing-audit.git
+[submodule "earshot"]
+	path = 07-maz-core/earshot
+	url = https://github.com/Leonxlnx/earshot.git
+[submodule "claude-copy-style"]
+	path = 07-maz-core/claude-copy-style
+	url = https://github.com/jasonc00person/claude-copy-style.git
+[submodule "ghost-editor"]
+	path = 07-maz-core/ghost-editor
+	url = https://github.com/kurbaitaev/ghost-editor.git
+[submodule "open-edits"]
+	path = 07-maz-core/open-edits
+	url = https://github.com/kevinbadi/open-edits.git
+[submodule "gbro-collage-broll"]
+	path = 07-maz-core/gbro-collage-broll
+	url = https://github.com/pyang5166/gbro-collage-broll.git
+[submodule "motion-kit"]
+	path = 07-maz-core/motion-kit
+	url = https://github.com/hughminhphan/motion-kit.git
+[submodule "video-director"]
+	path = 07-maz-core/video-director
+	url = https://github.com/SallyRS/video-director.git
+[submodule "dynamic-captions"]
+	path = 07-maz-core/dynamic-captions
+	url = https://github.com/reedodev/dynamic-captions.git
+[submodule "higgsfield-skills"]
+	path = 07-maz-core/higgsfield-skills
+	url = https://github.com/higgsfield-ai/skills.git
+[submodule "kinetic-typography-skills"]
+	path = 08-kaz-ads/kinetic-typography-skills
+	url = https://github.com/iart-ai/kinetic-typography-skills.git
+[submodule "apple-motion"]
+	path = 08-kaz-ads/apple-motion
+	url = https://github.com/IskakovDamir/apple-motion.git
+[submodule "product-launch-motion"]
+	path = 08-kaz-ads/product-launch-motion
+	url = https://github.com/AbubakrChan/product-launch-motion.git
+[submodule "product-launch-motion-skill"]
+	path = 08-kaz-ads/product-launch-motion-skill
+	url = https://github.com/ouerf-man/product-launch-motion-skill.git
+[submodule "saas-motion-kit"]
+	path = 08-kaz-ads/saas-motion-kit
+	url = https://github.com/tugrawork-creator/saas-motion-kit.git
+[submodule "charlie-motion-graphics-skills"]
+	path = 08-kaz-ads/charlie-motion-graphics-skills
+	url = https://github.com/charlie947/motion-graphics-skills.git
+[submodule "cinetic"]
+	path = 08-kaz-ads/cinetic
+	url = https://github.com/Leonxlnx/cinetic.git
+[submodule "1weiho-skills"]
+	path = 08-kaz-ads/1weiho-skills
+	url = https://github.com/1weiho/skills.git
+[submodule "what-if-animation"]
+	path = 09-daz-money/what-if-animation
+	url = https://github.com/kelano86/what-if-animation.git
+[submodule "faceless-shorts-creator"]
+	path = 09-daz-money/faceless-shorts-creator
+	url = https://github.com/hassancs91/claude-faceless-shorts-creator.git
+[submodule "clipify"]
+	path = 09-daz-money/clipify
+	url = https://github.com/louisedesadeleer/clipify.git
+[submodule "youtube-ai-motion-graphics"]
+	path = 09-daz-money/youtube-ai-motion-graphics
+	url = https://github.com/sirioberati/YouTube-AI-Motion-Graphics.git
+[submodule "vox-ai-motion-graphics"]
+	path = 09-daz-money/vox-ai-motion-graphics
+	url = https://github.com/Anil-matcha/vox-ai-motion-graphics-generator.git
+[submodule "paper-reel"]
+	path = 09-daz-money/paper-reel
+	url = https://github.com/haiderfarooq3/paper-reel.git
+[submodule "paper2video"]
+	path = 09-daz-money/paper2video
+	url = https://github.com/SunandBean/paper2video.git
+[submodule "anything2explainer"]
+	path = 09-daz-money/anything2explainer
+	url = https://github.com/Vincentwei1021/anything2explainer.git
+[submodule "tiktok-video-skills"]
+	path = 09-daz-money/tiktok-video-skills
+	url = https://github.com/iart-ai/tiktok-video-skills.git
+[submodule "erduo-broll-loop-engineering"]
+	path = 09-daz-money/erduo-broll-loop-engineering
+	url = https://github.com/erduo1998-cell/erduo-broll-loop-engineering.git
+[submodule "awesome-ai-motion"]
+	path = 10-reference/awesome-ai-motion
+	url = https://github.com/gongnyang/awesome-ai-motion.git
+[submodule "24fps-skills"]
+	path = 10-reference/24fps-skills
+	url = https://github.com/misbahsy/24fps-skills.git
+[submodule "elevenlabs-skills"]
+	path = 10-reference/elevenlabs-skills
+	url = https://github.com/elevenlabs/skills.git
+[submodule "blender-skills"]
+	path = 10-reference/blender-skills
+	url = https://github.com/kevinbadi/blender-skills.git
